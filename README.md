@@ -8,6 +8,14 @@ Excel uploads with row-level validation, online entry, approvals and scenarios.
 > credentials or private links are included. Replace `web/data.json` with your own extract
 > (schema in `docs/DATA_SCHEMA.md`) to run on real figures.
 
+## Public sample site
+
+The public GitHub Pages demo is at <https://vishalagl.github.io/App/> and serves the static
+files in `docs/`. It uses synthetic data only; the interactive roles and approvals are
+simulated in the current browser. The [Transfill Sales page](https://vishalagl.github.io/App/sales.html)
+is a visual sample and its submission/review API is not deployed. Do not enter real or
+confidential information. Production use requires the private authenticated deployment below.
+
 ## Private portal build
 
 For the backend-connected local pilot and the AirLife hosting handover, use
@@ -102,8 +110,8 @@ The complete front-end source of the current dashboard is included; nothing is m
 generated at build time. Content tied to live data was replaced: the embedded review notes
 (previous-format critique, variance narrative, missing-input list) are now generic or read from
 `data.json`, and names that were hard-coded (CEO, finance owner, due dates, joint-venture labels,
-one known model issue) now come from `data.json`. What does **not** exist yet and must be built
-is listed in `docs/FEATURES.md` §C.
+one known model issue) now come from `data.json`. The public static demo is not the private
+production portal. What does **not** exist yet and must be built is listed in `docs/FEATURES.md` §C.
 
 ## New release candidate: deployment and transfill sales
 Read [IT launch guide](deploy/IT-LAUNCH.md) before use. This is not a live system. The old demo workflow is not an employee production upload path.

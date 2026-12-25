@@ -1,5 +1,5 @@
 # AirLife Budget FY2027–28 — private-server release candidate
-**Status:** Local build, not deployed; no company identity or real financial baseline verified. Start with synthetic data on an isolated staging URL, then commission the production URL after owner/Finance approval.
+**Status:** A public static demo is hosted at `https://vishalagl.github.io/App/` and contains synthetic data only. The private portal is not deployed; no company identity or real financial baseline has been configured or verified. Start with synthetic data on an isolated staging URL, then commission the production URL after owner/Finance approval.
 
 ## Ask AirLife IT to provide
 - A persistent single-host VM/server (Linux or equivalent), Python 3.11+ WSGI service under a dedicated non-admin account.
