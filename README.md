@@ -11,8 +11,8 @@ Excel uploads with row-level validation, online entry, approvals and scenarios.
 ## Public sample site
 
 The public GitHub Pages demo is at <https://vishalagl.github.io/App/> and serves the static
-files in `docs/`. It uses synthetic data only; the interactive roles and approvals are
-simulated in the current browser. The [Transfill Sales page](https://vishalagl.github.io/App/docs/sales.html)
+files in `web/`. It uses synthetic data only; the interactive roles and approvals are
+simulated in the current browser. The [Transfill Sales page](https://vishalagl.github.io/App/web/sales.html)
 is a visual sample and its submission/review API is not deployed. Do not enter real or
 confidential information. Production use requires the private authenticated deployment below.
 
